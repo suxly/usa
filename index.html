@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cavaliers vs Spurs - Match Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #1c1e21;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .post-card {
+            background: #ffffff;
+            max-width: 650px;
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #000000 0%, #860038 100%);
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+        .header .badge {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .header h1 {
+            margin: 10px 0 5px;
+            font-size: 24px;
+        }
+        .header p {
+            margin: 0;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+        .scoreboard {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 25px 15px;
+            background-color: #fafafa;
+            border-bottom: 1px solid #e4e6eb;
+        }
+        .team {
+            text-align: center;
+            width: 35%;
+        }
+        .team-name {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .team-record {
+            font-size: 13px;
+            color: #65676b;
+        }
+        .score {
+            font-size: 36px;
+            font-weight: 800;
+            margin: 8px 0;
+        }
+        .winner {
+            color: #1877f2;
+        }
+        .vs {
+            font-size: 16px;
+            font-weight: bold;
+            color: #8a8d91;
+            background: #e4e6eb;
+            padding: 8px 12px;
+            border-radius: 50%;
+        }
+        .content {
+            padding: 20px 25px;
+            line-height: 1.6;
+        }
+        .content h2 {
+            font-size: 18px;
+            color: #050505;
+            margin-top: 0;
+        }
+        .stats-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        .stats-table th, .stats-table td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #e4e6eb;
+        }
+        .stats-table th {
+            background-color: #f7f8fa;
+            font-weight: 600;
+        }
+        .stats-table td:first-child, .stats-table th:first-child {
+            text-align: left;
+            font-weight: 600;
+        }
+        .highlights {
+            background-color: #f0f7ff;
+            border-left: 4px solid #1877f2;
+            padding: 12px 15px;
+            margin-top: 15px;
+            border-radius: 0 8px 8px 0;
+        }
+        .highlights h3 {
+            margin: 0 0 8px;
+            font-size: 15px;
+            color: #1877f2;
+        }
+        .highlights ul {
+            margin: 0;
+            padding-left: 20px;
+            font-size: 14px;
+        }
+        .footer {
+            padding: 15px 25px;
+            background-color: #f7f8fa;
+            font-size: 12px;
+            color: #65676b;
+            text-align: center;
+            border-top: 1px solid #e4e6eb;
+        }
+    </style>
+</head>
+<body>
+
+<div class="post-card">
+    <div class="header">
+        <span class="badge">NBA Regular Season • Final</span>
+        <h1>Spurs Extend Win Streak to Five on Wembanyama's Late Surge</h1>
+        <p>Rocket Arena, Cleveland • December 16, 2026</p>
+    </div>
+
+    <div class="scoreboard">
+        <div class="team">
+            <div class="team-name">San Antonio Spurs</div>
+            <div class="score winner">117</div>
+            <div class="team-record">Record: 22-5</div>
+        </div>
+        <div class="vs">VS</div>
+        <div class="team">
+            <div class="team-name">Cleveland Cavaliers</div>
+            <div class="score">113</div>
+            <div class="team-record">Record: 10-16</div>
+        </div>
+    </div>
+
+    <div class="content">
+        <h2>Game Summary</h2>
+        <p>
+            In a tight contest from start to finish, the San Antonio Spurs edged past the Cleveland Cavaliers <strong>117-113</strong>. Victor Wembanyama powered San Antonio down the stretch in the fourth quarter to seal their fifth consecutive victory.
+        </p>
+
+        <table class="stats-table">
+            <thead>
+                <tr>
+                    <th>Team</th>
+                    <th>Q1</th>
+                    <th>Q2</th>
+                    <th>Q3</th>
+                    <th>Q4</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Spurs</td>
+                    <td>34</td>
+                    <td>31</td>
+                    <td>24</td>
+                    <td>28</td>
+                    <td><strong>117</strong></td>
+                </tr>
+                <tr>
+                    <td>Cavaliers</td>
+                    <td>34</td>
+                    <td>25</td>
+                    <td>28</td>
+                    <td>26</td>
+                    <td><strong>113</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="highlights">
+            <h3>Top Performers</h3>
+            <ul>
+                <li><strong>Victor Wembanyama (Spurs):</strong> 39 points (19 in the fourth quarter) and 12 rebounds.</li>
+                <li><strong>Stephon Castle (Spurs):</strong> 23 points and 14 assists.</li>
+                <li><strong>James Harden (Cavaliers):</strong> 24 points and 9 assists.</li>
+                <li><strong>Donovan Mitchell (Cavaliers):</strong> 23 points and 7 assists.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        #NBA #Spurs #Cavaliers #VictorWembanyama #Basketball
+    </div>
+</div>
+
+</body>
+</html>
